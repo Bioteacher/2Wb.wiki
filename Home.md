@@ -16,10 +16,12 @@ www.physiologie.cc gibt einen Überblick in die Physiologie des Menschen, schaue
 
 ## Hier finden sich die Links zu den Quellen für Ihr Thema im Herzpuzzle
 
-Gruppe A: Wie kommt es zum Herzinfarkt
+Gruppe A: Wie kommt es zum Herzinfarkt http://www.herz.hexal.de/erkrankungen/koronare-herzkrankheit/
 
 Gruppe B: Der Transport von CO2 und O2 im Blut http://www.spektrum.de/magazin/haemoglobin/827529
 
-Gruppe C: Woraus Blut besteht 
+Gruppe C: Woraus Blut besteht http://www.spektrum.de/lexikon/biologie-kompakt/blut/1703
 
-Gruppe D: Wie wird Blut in den Venen transportiert
+Gruppe D: Wie wird Blut in den Venen transportiert http://www.schwabe.de/anwendungen/venenschwaeche/entstehung/
+
+http://www.spektrum.de/lexikon/biologie/venen/69164
