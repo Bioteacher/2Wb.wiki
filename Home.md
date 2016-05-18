@@ -16,4 +16,7 @@ www.physiologie.cc gibt einen Überblick in die Physiologie des Menschen, schaue
 
 Hier finden sich die Links zu den Quellen für Ihr Thema im [Herzpuzzle](github.com/Bioteacher)
 
-Gruppe http://www.spektrum.de/magazin/haemoglobin/827529
+Gruppe A: Wie kommt es zum Herzinfarkt
+Gruppe B: Der Transport von CO2 und O2 im Blut http://www.spektrum.de/magazin/haemoglobin/827529
+Gruppe C: Woraus Blut besteht 
+Gruppe D: Wie wird Blut in den Venen transportiert
